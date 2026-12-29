@@ -4,7 +4,7 @@
 
 <p align="center"><b>简体中文</b> · <a href="https://github.com/crypto-virtuos/crypto-virtuos/blob/main/README.en.md">English</a></p>
 
-10+ 年测试经验，专注交易系统质量保障与自动化平台开发。用 AI 辅助评审用例，用代码复算每笔成交和资金变动。
+10+ 年测试经验，专注自动化测试框架与质量平台开发。用 AI 辅助用例评审，让接口、Web 和 App 自动回归，持续巡检线上服务。
 
 ## 代表项目
 

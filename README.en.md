@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://github.com/crypto-virtuos">简体中文</a> · <b>English</b></p>
 
-10+ years in software testing. I build automation platforms for trading systems, use AI to review test cases, and write code to reconcile fills and balances.
+10+ years in software testing. I build test automation frameworks and quality platforms, use AI to review test cases, and automate API, web and mobile regression tests and production health checks.
 
 ## Projects
 
