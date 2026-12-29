@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 462" width="1200" height="462" role="img" aria-labelledby="title desc">
+<title id="title">Virtuos — Software Engineer in Test</title>
+<desc id="desc">Three floating test layers verify API, UI and data. A bright green check marks a passing run.</desc>
+<defs>
+  <linearGradient id="night" x2="1" y2=".45"><stop stop-color="#06111e"/><stop offset="1" stop-color="#10112b"/></linearGradient>
+  <linearGradient id="ink"><stop stop-color="#56f4d1"/><stop offset=".49" stop-color="#66beff"/><stop offset="1" stop-color="#bc98ff"/></linearGradient>
+  <radialGradient id="aura"><stop stop-color="#544cdd" stop-opacity=".43"/><stop offset="1" stop-color="#313595" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M0 36V0H36" fill="none" stroke="#8cb4fe" stroke-opacity=".10"/></pattern>
+  <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#c2bfff" opacity=".38"/></pattern>
+  <filter id="glow" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="6"/></filter>
+  <clipPath id="border"><rect width="1200" height="462" rx="24"/></clipPath>
+  <g id="layer" stroke="currentColor" stroke-linejoin="round">
+    <path d="M-152 0L0 73 152 0V15L0 89 -152 15Z" fill="#0c1937" stroke-width="1.6"/>
+    <path d="M-152 0L0 -73 152 0 0 73Z" fill="#102546" stroke-width="2"/>
+    <path d="M-140 0L0 -66 140 0 0 66Z" fill="url(#dots)" stroke-opacity=".45"/>
+    <path d="M-147 10L0 81 147 10" stroke-width="4" filter="url(#glow)" fill="none"/>
+    <path d="M-116 26l40 19m8 4 7 3M117 25l-40 19" stroke-width="3"/>
+  </g>
+  <style>
+    text{font-family:'Courier New',monospace}
+    .sans{font-family:Arial,Helvetica,sans-serif;font-weight:700}
+    .flow{stroke-dasharray:4 12;animation:travel 2s linear infinite}
+    .cursor{animation:blink 1.4s steps(2) infinite}
+    .float{animation:lift 5s ease-in-out infinite}
+    @keyframes travel{to{stroke-dashoffset:-64}}
+    @keyframes blink{50%{opacity:.15}}
+    @keyframes lift{50%{transform:translateY(-7px)}}
+    @media (prefers-reduced-motion:reduce){.flow,.cursor,.float{animation:none}}
+  </style>
+</defs>
+<g clip-path="url(#border)">
+  <rect width="1200" height="462" fill="url(#night)"/>
+  <rect width="1200" height="462" fill="url(#grid)"/>
+  <ellipse cx="910" cy="265" rx="405" ry="360" fill="url(#aura)"/>
+  <path d="M24 52H1176M24 410H1176" stroke="#344360"/>
+  <circle cx="39" cy="27" r="5" fill="#ff7289"/><circle cx="57" cy="27" r="5" fill="#ffd36a"/><circle cx="75" cy="27" r="5" fill="#50f3ca"/>
+  <g fill="#a5b8d6" font-size="15">
+    <text x="101" y="32">virtuos / quality-lab</text>
+    <text x="1160" y="32" text-anchor="end" fill="#6df5d7">WEB  ·  MOBILE  ·  WEB3</text>
+    <text x="48" y="442" letter-spacing="2">PYTHON   /   GO   /   TYPESCRIPT</text>
+    <text x="1156" y="442" text-anchor="end" letter-spacing="2">TRACE  →  REPLAY  →  VERIFY</text>
+  </g>
+  <text x="48" y="108" fill="#66efdb" font-size="17" letter-spacing="3">// QUALITY ENGINEERING</text>
+  <text x="39" y="224" font-size="144" class="sans" fill="url(#ink)" letter-spacing="-8">Virtuos</text>
+  <text x="49" y="277" font-size="34" class="sans" fill="#f0f6ff" letter-spacing="-.8">Software Engineer in Test</text>
+  <text x="49" y="314" font-size="19" fill="#afc4e4">Test platforms · Automation · Trading systems</text>
+  <rect x="48" y="342" width="488" height="45" rx="8" stroke="#245567" fill="#061822"/>
+  <text x="65" y="371" fill="#62f3c9" font-size="19">$ python3 forge.py</text>
+  <rect x="278" y="354" width="10" height="21" class="cursor" fill="#62f3c9"/>
+  <text x="517" y="370" text-anchor="end" font-size="15" fill="#89d8cc">LOCAL MOCK</text>
+  <g fill="none" stroke="#7a8acf" stroke-width="1.2" opacity=".55">
+    <path d="M600 243L891 102 1182 243 891 384Z M600 263L891 404 1182 263 M615 216L891 82 1167 216" stroke-dasharray="3 7"/>
+    <path d="M591 173H692L762 207M596 321H692L762 286M1009 240H1186"/>
+  </g>
+  <path d="M591 173H692L762 207M596 321H692L762 286M1009 240H1186" class="flow" stroke="url(#ink)" stroke-width="2.6" fill="none"/>
+  <g transform="translate(890 0)">
+    <use href="#layer" y="294" color="#ae83ff"/>
+    <use href="#layer" y="237" color="#58abff"/>
+    <g class="float">
+      <use href="#layer" y="180" color="#53eedb"/>
+      <path d="M0 100L59 134V202L0 236 -59 202V134Z" fill="#061f32" stroke="#51f2d0" stroke-width="5" filter="url(#glow)"/>
+      <path d="M0 100L59 134V202L0 236 -59 202V134Z" fill="#081a32" stroke="#77ffdc" stroke-width="2.5"/>
+      <path d="M0 110L50 139V197L0 226 -50 197V139Z" fill="#0c3440" stroke="#278f94"/>
+      <path d="M-25 168L-7 186 27 149" stroke="#6effd8" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g font-size="17" font-weight="bold">
+    <path d="M1000 154L1040 116H1147" stroke="#53eedb" fill="none"/><text x="1050" y="106" fill="#53eedb">UI</text>
+    <path d="M1025 230L1061 197H1147" stroke="#78bfff" fill="none"/><text x="1071" y="187" fill="#8ecbff">API</text>
+    <path d="M1028 302L1061 335H1147" stroke="#be92ff" fill="none"/><text x="1071" y="325" fill="#caacff">DATA</text>
+  </g>
+</g></svg>
