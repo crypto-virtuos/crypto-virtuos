@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="72" viewBox="0 0 260 72" role="img" aria-label="Hi, I’m Virtuos!">
+<title>Hi, I’m Virtuos!</title>
+<style>
+text { font: bold 34px Arial, sans-serif; fill:#24292f; transform-box:fill-box; transform-origin:center bottom }
+@media (prefers-color-scheme:dark) { text { fill:#f0f6fc } }
+</style>
+<text x="3.00" y="54" style="animation-delay:0ms">H</text>
+<text x="27.55" y="54" style="animation-delay:53ms">i</text>
+<text x="37.00" y="54" style="animation-delay:106ms">,</text>
+<text x="55.89" y="54" style="animation-delay:212ms">I</text>
+<text x="65.34" y="54" style="animation-delay:265ms">’</text>
+<text x="74.79" y="54" style="animation-delay:318ms">m</text>
+<text x="114.46" y="54" style="animation-delay:424ms">V</text>
+<text x="137.14" y="54" style="animation-delay:477ms">i</text>
+<text x="145.97" y="54" style="animation-delay:530ms">r</text>
+<text x="159.20" y="54" style="animation-delay:583ms">t</text>
+<text x="170.53" y="54" style="animation-delay:636ms">u</text>
+<text x="191.29" y="54" style="animation-delay:689ms">o</text>
+<text x="212.06" y="54" style="animation-delay:742ms">s</text>
+<text x="230.97" y="54" style="animation-delay:795ms">!</text>
+</svg>
